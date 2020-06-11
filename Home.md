@@ -1,5 +1,3 @@
-Welcome to the A-TALE-OF-THREE-CITIES wiki!
-
 # Overview of the tasks performed and the insights gained
 
 ## Process flow
