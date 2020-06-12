@@ -21,7 +21,6 @@ Data exploration and visualization is done using SparkR, SparkSQL, ggplot2, html
 #### Fully explorable geoplot done using leaflet with ESRI plugin (with a subset of the data) attached in the artifacts :
 ![geoplot](https://github.com/microsoft/A-TALE-OF-THREE-CITIES/blob/master/images/geoplot.jpg)
 
-http://htmlpreview.github.io/?https://blob9cognitive.z21.web.core.windows.net/rwidgets_safety_events_mapexploration.html
-
+The interactive map with a subset of the data can be viewed [here](https://blob9cognitive.z21.web.core.windows.net/rwidgets_safety_events_mapexploration.html)
 
 
